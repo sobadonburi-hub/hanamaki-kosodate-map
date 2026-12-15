@@ -1,0 +1,37 @@
+name: マップ自動点検
+
+on:
+  schedule:
+    - cron: "0 22 * * 0"   # 毎週月曜 7:00 JST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: 点検を実行
+        run: python tools/check_map.py
+      - name: 結果を保存
+        run: |
+          git config user.name "map-check-bot"
+          git config user.email "map-check-bot@users.noreply.github.com"
+          git add monitor/link_snapshot.json
+          git diff --cached --quiet || (git commit -m "自動点検: スナップショット更新" && git push)
+      - name: 要対応があれば Issue を作成
+        if: hashFiles('monitor/has_findings') != '' 
+        run: |
+          if [ "$(cat monitor/has_findings)" = "1" ]; then
+            gh issue create --title "自動点検: 要確認があります（$(date -u +%F)）" --body-file monitor/report.md
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
