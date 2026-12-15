@@ -21,12 +21,21 @@ jobs:
       - run: pip install requests beautifulsoup4
       - name: 点検を実行
         run: python tools/check_map.py
+      - name: ウェブ巡回（花巻市の新着ページ）
+        run: python tools/patrol.py
       - name: 結果を保存
         run: |
           git config user.name "map-check-bot"
           git config user.email "map-check-bot@users.noreply.github.com"
-          git add monitor/link_snapshot.json index.html
+          git add monitor/link_snapshot.json monitor/patrol_snapshot.json index.html
           git diff --cached --quiet || (git commit -m "自動点検: スナップショット更新" && git push)
+      - name: 巡回で新着があれば Issue を作成
+        run: |
+          if [ "$(cat monitor/patrol_has_findings 2>/dev/null)" = "1" ]; then
+            gh issue create --title "ウェブ巡回: 新着ページがあります（$(date -u +%F)）" --body-file monitor/patrol_report.md
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: 要対応があれば Issue を作成
         if: hashFiles('monitor/has_findings') != '' 
         run: |
