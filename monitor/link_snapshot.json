@@ -1,12 +1,12 @@
 {
  "http://c-aka.com/hanakita/": {
-  "fails": 2,
+  "fails": 3,
   "hash": null,
   "kw": [],
   "status": 404
  },
  "http://c-aka.com/hanakita2/": {
-  "fails": 2,
+  "fails": 3,
   "hash": null,
   "kw": [],
   "status": 404
@@ -72,10 +72,10 @@
   "status": 200
  },
  "http://www.ki.aso.ac.jp/yuguchi/": {
-  "fails": 0,
+  "fails": 1,
   "hash": "d6af1fd8a6bd4b98",
   "kw": [],
-  "status": 200
+  "status": 0
  },
  "http://www.sasayou.jp/": {
   "fails": 0,
@@ -156,7 +156,7 @@
   "status": 200
  },
  "https://jyoseitokonomirai.org/syoukibohoiku": {
-  "fails": 2,
+  "fails": 3,
   "hash": null,
   "kw": [],
   "status": 0
@@ -280,7 +280,7 @@
   "status": 200
  },
  "https://www.actseminar.biz/": {
-  "fails": 2,
+  "fails": 3,
   "hash": null,
   "kw": [],
   "status": 0
@@ -951,19 +951,19 @@
   "fails": 0,
   "hash": "e2144041072afa31",
   "kw": [],
-  "status": 429
+  "status": 200
  },
  "https://www.instagram.com/mohikan_syokudo/": {
   "fails": 0,
   "hash": "e2144041072afa31",
   "kw": [],
-  "status": 429
+  "status": 200
  },
  "https://www.ki.aso.ac.jp/ohtani/": {
-  "fails": 0,
+  "fails": 1,
   "hash": "8ec33fb1b4147ddd",
   "kw": [],
-  "status": 200
+  "status": 0
  },
  "https://www.kukuruhanamaki.com/nurseryschool/": {
   "fails": 0,
