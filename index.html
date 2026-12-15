@@ -516,8 +516,8 @@
         <div id="sidebar-meta">
           <span class="note">岩手県花巻市</span>
           <div class="meta-right">
-            <span class="badge">232件掲載</span>
-            <span class="updated">最終更新: 2026年12月15日 23:05</span>
+            <span class="badge">235件掲載</span>
+            <span class="updated">最終更新: 2026年12月15日 23:50</span>
           </div>
         </div>
         <div class="fac-list" id="fac-list"></div>
@@ -1827,7 +1827,7 @@ const DATA = [
     "note": "県立／高校生向け／月〜金9:00-16:00／座標は町丁目レベルの近似値"
   },
   {
-    "category": "フリースクール",
+    "category": "学習支援・居場所",
     "name": "未来の扉（特定非営利活動法人未来の扉）",
     "address": "〒024-0084 岩手県北上市さくら通り2-1-1（北上市文化交流センターさくらホール）",
     "phone": "",
@@ -1837,7 +1837,7 @@ const DATA = [
     "lat": 39.297012,
     "lon": 141.111633,
     "hasLocation": true,
-    "note": "参考：北上市の施設（花巻市内に該当施設が少ないため近隣情報として掲載）／小学生〜高校生対象、不登校児童生徒向け学習支援等／※日中の『お昼の寺子屋』プログラムは運営団体サイト上で休止中の表示あり（要確認）"
+    "note": "参考：北上市の施設（花巻市内に該当施設が少ないため近隣情報として掲載）／運営：NPO法人未来の扉／小学生〜高校生対象の学習支援・居場所づくり（みんなの寺子屋）／※公式サイトの更新は2021年で止まっており、不登校支援の『お昼の寺子屋』は休止中の表示あり。現在の開催状況は未確認のため、利用前に必ず運営団体へご確認ください"
   },
   {
     "category": "放課後等デイサービス",
@@ -3580,6 +3580,45 @@ const DATA = [
     "lon": 141.1183692,
     "hasLocation": true,
     "note": "【公園】住宅街の公園"
+  },
+  {
+    "category": "習い事・教室",
+    "name": "ヤマハ音楽教室 ピアノハウス（正時堂）",
+    "address": "岩手県花巻市西大通り1丁目20-5",
+    "phone": "",
+    "url": "https://school.jp.yamaha.com/music/venues/detail/?prefecture=%E5%B2%A9%E6%89%8B%E7%9C%8C%E8%8A%B1%E5%B7%BB%E5%B8%82",
+    "instagram": "",
+    "facebook": "",
+    "lat": 39.392746,
+    "lon": 141.105972,
+    "hasLocation": true,
+    "note": "【音楽教室】運営：株式会社正時堂／バス花巻駅から徒歩5分／コース・開講日・料金は公式ページまたは教室にご確認ください"
+  },
+  {
+    "category": "習い事・教室",
+    "name": "ヤマハ音楽教室 鍛冶町センター（正時堂）",
+    "address": "岩手県花巻市鍛冶町5-14",
+    "phone": "",
+    "url": "https://school.jp.yamaha.com/music/venues/detail/?prefecture=%E5%B2%A9%E6%89%8B%E7%9C%8C%E8%8A%B1%E5%B7%BB%E5%B8%82",
+    "instagram": "",
+    "facebook": "",
+    "lat": 39.384804,
+    "lon": 141.112793,
+    "hasLocation": true,
+    "note": "【音楽教室】運営：株式会社正時堂／バス鍛治町から徒歩1分／コース・開講日・料金は公式ページまたは教室にご確認ください"
+  },
+  {
+    "category": "習い事・教室",
+    "name": "カワイ音楽教室 四日町",
+    "address": "岩手県花巻市四日町1-2-37",
+    "phone": "0197-64-0333",
+    "url": "https://music.kawai.jp/search/detail/00M371",
+    "instagram": "",
+    "facebook": "",
+    "lat": 39.395947,
+    "lon": 141.113831,
+    "hasLocation": true,
+    "note": "【音楽教室】大谷幼稚園向かい／総合受付 火〜土 10:00〜17:00／3歳ソルフェージュ・4歳からのピアノ・小学生からのピアノ／専用駐車場なし／無料体験レッスンあり（要申込）"
   }
 ];
 
@@ -3609,7 +3648,7 @@ spreadOverlaps(DATA);
 const CATEGORY_GROUPS = [
   { title: "学校・フリースクール", cats: ["小学校","中学校","フリースクール","高等学校","特別支援学校"], borderColor: "#1D4ED8" },
   { title: "未就学児", cats: ["支援センター","保育園","小規模保育","幼稚園","こども園"], borderColor: "#E11D48" },
-  { title: "学習・障がい児支援", cats: ["放課後等デイサービス","学習塾","学習支援・居場所"], borderColor: "#5B21B6" },
+  { title: "学習・障がい児支援", cats: ["放課後等デイサービス","学習塾","学習支援・居場所","習い事・教室"], borderColor: "#5B21B6" },
   { title: "地域施設・居場所", cats: ["図書館","振興センター","学童クラブ"], borderColor: "#D3A50E" },
   { title: "子育てサポート", cats: ["こども食堂","子育て支援サービス","産前・産後サポート","あそび"], borderColor: "#166534" }
 ];
@@ -3628,6 +3667,7 @@ const CATEGORY_CONFIG = {
   "放課後等デイサービス": { color: "#5B21B6", icon: "放", weight: 400, scale: 0.8 },
   "学習塾":     { color: "#D946EF", icon: "塾", weight: 400, scale: 0.8 },
   "学習支援・居場所": { color: "#96204F", icon: "居", weight: 400, scale: 0.8 },
+  "習い事・教室": { color: "#475569", icon: "音", weight: 400, scale: 0.8 },
   "図書館":     { color: "#D3A50E", icon: "本", weight: 400, scale: 0.8 },
   "振興センター": { color: "#EA580C", icon: "振", weight: 400, scale: 0.8 },
   "学童クラブ": { color: "#854D0E", icon: "学", weight: 400, scale: 0.8 },
