@@ -1,0 +1,1124 @@
+{
+ "http://c-aka.com/hanakita/": {
+  "fails": 1,
+  "hash": null,
+  "kw": [],
+  "status": 404
+ },
+ "http://c-aka.com/hanakita2/": {
+  "fails": 1,
+  "hash": null,
+  "kw": [],
+  "status": 404
+ },
+ "http://central-hanamaki.com/nijiirokodomoen/": {
+  "fails": 0,
+  "hash": "2722f0d4180e7a1f",
+  "kw": [],
+  "status": 200
+ },
+ "http://dai2wakaba.sakura.ne.jp/": {
+  "fails": 0,
+  "hash": "5650d9e9f1943c5b",
+  "kw": [],
+  "status": 200
+ },
+ "http://matsuzonofukushikai.jp/hiijyounohoikuen/": {
+  "fails": 0,
+  "hash": "94abfaddfdb987a6",
+  "kw": [],
+  "status": 200
+ },
+ "http://matsuzonofukushikai.jp/matsuzonohoikuen/": {
+  "fails": 0,
+  "hash": "eb793f649b57f5e9",
+  "kw": [],
+  "status": 200
+ },
+ "http://matsuzonofukushikai.jp/tsukushihoikuen/": {
+  "fails": 0,
+  "hash": "40175da9253d8f85",
+  "kw": [],
+  "status": 200
+ },
+ "http://ootani-ohisamahoikuen.jp/": {
+  "fails": 0,
+  "hash": "a192ecdaaeb9ce4f",
+  "kw": [],
+  "status": 200
+ },
+ "http://shimahoikuen.com/": {
+  "fails": 0,
+  "hash": "060fbfe65edea1ca",
+  "kw": [],
+  "status": 200
+ },
+ "http://wakaba1.sakura.ne.jp/": {
+  "fails": 0,
+  "hash": "de174a610f6474b0",
+  "kw": [],
+  "status": 200
+ },
+ "http://www.j-chihirokai.or.jp/": {
+  "fails": 0,
+  "hash": "79e6c44af2f3abf1",
+  "kw": [],
+  "status": 200
+ },
+ "http://www.j-chihirokai.or.jp/publics/index/46/": {
+  "fails": 0,
+  "hash": "170c42c21d3c9bd2",
+  "kw": [],
+  "status": 200
+ },
+ "http://www.ki.aso.ac.jp/yuguchi/": {
+  "fails": 0,
+  "hash": "d6af1fd8a6bd4b98",
+  "kw": [],
+  "status": 200
+ },
+ "http://www.sasayou.jp/": {
+  "fails": 0,
+  "hash": "9d3a4b6031cc6900",
+  "kw": [],
+  "status": 200
+ },
+ "http://www.yasawa.jp/": {
+  "fails": 0,
+  "hash": "5c25fa87ef9a8541",
+  "kw": [],
+  "status": 200
+ },
+ "https://ginga-hanamaki.com/": {
+  "fails": 0,
+  "hash": "370d7e858a58e32a",
+  "kw": [],
+  "status": 200
+ },
+ "https://hananoba.com/free-school/": {
+  "fails": 0,
+  "hash": "c2b1f0922a1ba382",
+  "kw": [],
+  "status": 200
+ },
+ "https://hananoba.com/terakoya/": {
+  "fails": 0,
+  "hash": "5e29ebaa063aeaa4",
+  "kw": [],
+  "status": 200
+ },
+ "https://happiness-hanamaki.com/": {
+  "fails": 0,
+  "hash": "c48440a4905cae95",
+  "kw": [],
+  "status": 200
+ },
+ "https://hitoshizuku-hanamaki.co.jp/potori/": {
+  "fails": 0,
+  "hash": "d0eabccd8531468f",
+  "kw": [],
+  "status": 200
+ },
+ "https://hka-hs.note.jp/": {
+  "fails": 0,
+  "hash": "f8d54214bfe0d937",
+  "kw": [],
+  "status": 200
+ },
+ "https://i-hoiku.kumiai-js.com/hoikuen.html#hatiman": {
+  "fails": 0,
+  "hash": "5716f6e145feec66",
+  "kw": [
+   "移転"
+  ],
+  "status": 200
+ },
+ "https://i-hoiku.kumiai-js.com/hoikuen.html#nibori": {
+  "fails": 0,
+  "hash": "5716f6e145feec66",
+  "kw": [
+   "移転"
+  ],
+  "status": 200
+ },
+ "https://i-hoiku.kumiai-js.com/hoikuen.html#yaehata": {
+  "fails": 0,
+  "hash": "5716f6e145feec66",
+  "kw": [
+   "移転"
+  ],
+  "status": 200
+ },
+ "https://i-hoiku.kumiai-js.com/kodomoen.html": {
+  "fails": 0,
+  "hash": "ef315ad1b2ce8623",
+  "kw": [],
+  "status": 200
+ },
+ "https://jyoseitokonomirai.org/syoukibohoiku": {
+  "fails": 1,
+  "hash": null,
+  "kw": [],
+  "status": 0
+ },
+ "https://katekyo-iwate.com/hanamaki/": {
+  "fails": 0,
+  "hash": "a1103ab22fafaca4",
+  "kw": [
+   "終了しました"
+  ],
+  "status": 200
+ },
+ "https://kurazemi.co.jp/business/": {
+  "fails": 0,
+  "hash": "79a92eb9e7389d17",
+  "kw": [],
+  "status": 200
+ },
+ "https://manmaru.org/%E3%81%BE%E3%82%93%E3%81%BE%E3%82%8B%E3%81%BD%E3%81%A3%E3%81%A8/": {
+  "fails": 0,
+  "hash": "d68aef26e578766a",
+  "kw": [],
+  "status": 200
+ },
+ "https://midorinohoikuen.com/": {
+  "fails": 0,
+  "hash": "d9b931e3396c51e2",
+  "kw": [],
+  "status": 200
+ },
+ "https://minori241553.wixsite.com/minori": {
+  "fails": 0,
+  "hash": "e25589c150ee57b3",
+  "kw": [],
+  "status": 200
+ },
+ "https://mirainotobira.com/": {
+  "fails": 0,
+  "hash": "d5b708e2747ff86a",
+  "kw": [
+   "休止"
+  ],
+  "status": 200
+ },
+ "https://music.kawai.jp/search/detail/00M371": {
+  "fails": 0,
+  "hash": "bfd0c856c1f0f471",
+  "kw": [],
+  "status": 200
+ },
+ "https://nekkostaff.wixsite.com/nekko": {
+  "fails": 0,
+  "hash": "cfe5d4b2de002f6f",
+  "kw": [],
+  "status": 200
+ },
+ "https://nimaibashihoikuen.jp/": {
+  "fails": 0,
+  "hash": "e335f3fec21ff54c",
+  "kw": [],
+  "status": 200
+ },
+ "https://nukumaru-hanamaki.jimdofree.com/": {
+  "fails": 0,
+  "hash": "e19aa8132805c0c6",
+  "kw": [],
+  "status": 200
+ },
+ "https://poppoproject.jimdofree.com/": {
+  "fails": 0,
+  "hash": "f5c185fb58680480",
+  "kw": [],
+  "status": 200
+ },
+ "https://poppoproject.jimdofree.com/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E5%A4%9C%E3%81%94%E9%A3%AF%E4%BC%9A/": {
+  "fails": 0,
+  "hash": "b288957bfec6a458",
+  "kw": [],
+  "status": 200
+ },
+ "https://reserva.be/en_tudoiba/about": {
+  "fails": 0,
+  "hash": "5fc215b2927cc00a",
+  "kw": [],
+  "status": 200
+ },
+ "https://school.jp.yamaha.com/music/venue/detail/?id=603003001": {
+  "fails": 0,
+  "hash": "6721a708d1c10ebd",
+  "kw": [],
+  "status": 200
+ },
+ "https://school.jp.yamaha.com/music/venue/detail/?id=603003023": {
+  "fails": 0,
+  "hash": "dd51b6146dbe9fdc",
+  "kw": [],
+  "status": 200
+ },
+ "https://top.kodomonokuni.net/": {
+  "fails": 0,
+  "hash": "891dc7c3f48aa5b1",
+  "kw": [],
+  "status": 200
+ },
+ "https://tousei.tokyo.jp/nozomi/access_hanamaki/": {
+  "fails": 0,
+  "hash": "c04a04cd89ceee84",
+  "kw": [],
+  "status": 200
+ },
+ "https://tsukurukai.net/": {
+  "fails": 0,
+  "hash": "21d9ae40c54d79eb",
+  "kw": [],
+  "status": 200
+ },
+ "https://tutizawa.com/": {
+  "fails": 0,
+  "hash": "096a7c8b7f7ed0cb",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.actseminar.biz/": {
+  "fails": 1,
+  "hash": null,
+  "kw": [],
+  "status": 0
+ },
+ "https://www.ans.co.jp/n/mutsumi-ho/index.html": {
+  "fails": 0,
+  "hash": "0220d4a999e60dff",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/1008981/index.html": {
+  "fails": 0,
+  "hash": "926975b1fcb32862",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/nitobekinenkan/index.html": {
+  "fails": 0,
+  "hash": "381c6d89e156a92b",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/yorozutetsugoro/1002101.html": {
+  "fails": 0,
+  "hash": "3451903e8efa618d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/bunkasports/sports/1019891/shisetsu/1001954.html": {
+  "fails": 0,
+  "hash": "7168dfa4cea0c148",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/bunkasports/sports/1019891/shisetsu/1012639/1001955.html": {
+  "fails": 0,
+  "hash": "8b406644ce65322a",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kanko/location/spot/1015198/1000651.html": {
+  "fails": 0,
+  "hash": "961469d5a24ff912",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kanko/location/spot/1015198/1000655.html": {
+  "fails": 0,
+  "hash": "515dc13b0a84db2c",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kosodate/azukeru/byougojihoiku/1001443.html": {
+  "fails": 0,
+  "hash": "db722b151bb18feb",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kosodate/odekake/kosodateshien_center/1001460.html": {
+  "fails": 0,
+  "hash": "780dc569fb275b2d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kosodate/odekake/kosodateshien_center/1023263/index.html": {
+  "fails": 0,
+  "hash": "5239b10cb1a65fe3",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001491/index.html": {
+  "fails": 0,
+  "hash": "79e31b2b8eb76e39",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001499/index.html": {
+  "fails": 0,
+  "hash": "45fc060cbc30d1bd",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001503/index.html": {
+  "fails": 0,
+  "hash": "91c13ce0717d9d0d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001510/index.html": {
+  "fails": 0,
+  "hash": "afa49b1c010d5044",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001519/index.html": {
+  "fails": 0,
+  "hash": "51d29b90b0434ddd",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001530/index.html": {
+  "fails": 0,
+  "hash": "3d671d494d2ccacb",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001533/index.html": {
+  "fails": 0,
+  "hash": "e7c5d303122e98a1",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001547/index.html": {
+  "fails": 0,
+  "hash": "61ecc04d0393868d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001550/index.html": {
+  "fails": 0,
+  "hash": "2ce7d9be894f31d1",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001592/index.html": {
+  "fails": 0,
+  "hash": "aa8e75d24fd8830d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001611/index.html": {
+  "fails": 0,
+  "hash": "6e20082e51039ad0",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001630/index.html": {
+  "fails": 0,
+  "hash": "c6e5558d1f847f9b",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001635/index.html": {
+  "fails": 0,
+  "hash": "29635774ce9c7ca3",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001641/index.html": {
+  "fails": 0,
+  "hash": "dda242cb63aa8af9",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001647/index.html": {
+  "fails": 0,
+  "hash": "b175ae22f777c38c",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001662/index.html": {
+  "fails": 0,
+  "hash": "09b79ee9f0570d6d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001669/index.html": {
+  "fails": 0,
+  "hash": "e51a43c4c7ba3eff",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001721/index.html": {
+  "fails": 0,
+  "hash": "323b1f3d16433ec9",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007125/index.html": {
+  "fails": 0,
+  "hash": "37b3a09654b51b88",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007126/index.html": {
+  "fails": 0,
+  "hash": "8c58caf1ad9c8283",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007127/index.html": {
+  "fails": 0,
+  "hash": "e9b0eabc9424121c",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007130/index.html": {
+  "fails": 0,
+  "hash": "20a1e4ba455c7383",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007131/index.html": {
+  "fails": 0,
+  "hash": "55a2726fda7ee6eb",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007132/index.html": {
+  "fails": 0,
+  "hash": "d61b673e677719ea",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007133/index.html": {
+  "fails": 0,
+  "hash": "c1784627518b57f3",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007134/index.html": {
+  "fails": 0,
+  "hash": "af57db56312608fa",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007135/index.html": {
+  "fails": 0,
+  "hash": "195e1b2e6466574d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sodan/1001383.html": {
+  "fails": 0,
+  "hash": "7b63d79ce31dc16e",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/kurashi/koen_ryokuka/1020299/1001174.html": {
+  "fails": 0,
+  "hash": "d3c048bab343f667",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/miyazawakenji/dowamura/index.html": {
+  "fails": 0,
+  "hash": "06d0209ddec78eb4",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/miyazawakenji/ihatov/index.html": {
+  "fails": 0,
+  "hash": "5cb283572eefa9ac",
+  "kw": [
+   "休止"
+  ],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/miyazawakenji/kinenkan/index.html": {
+  "fails": 0,
+  "hash": "7c68b56285104d29",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisei/chiiki/1008205/1018382.html": {
+  "fails": 0,
+  "hash": "212fb93fb5811024",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019085/1019104.html": {
+  "fails": 0,
+  "hash": "70d514dae8005235",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019085/1019106.html": {
+  "fails": 0,
+  "hash": "5407158756fbd7b2",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019085/1019107.html": {
+  "fails": 0,
+  "hash": "095861154547ee22",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019085/1019108.html": {
+  "fails": 0,
+  "hash": "08b9f919b272b064",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019085/1019109.html": {
+  "fails": 0,
+  "hash": "9f8be9ebbe3ed2ff",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019085/1019113.html": {
+  "fails": 0,
+  "hash": "e1cfc3380dee7760",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019085/1019115.html": {
+  "fails": 0,
+  "hash": "f18a0c92fe17cd4c",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019252.html": {
+  "fails": 0,
+  "hash": "ae21760bf04ced10",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019254.html": {
+  "fails": 0,
+  "hash": "11c5ba1791e15dcc",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019255.html": {
+  "fails": 0,
+  "hash": "d8057324fc85668d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019256.html": {
+  "fails": 0,
+  "hash": "77fef9abfb1479d0",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019257.html": {
+  "fails": 0,
+  "hash": "7283e81a5af51506",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019258.html": {
+  "fails": 0,
+  "hash": "1876b8bbf5939a48",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019259.html": {
+  "fails": 0,
+  "hash": "5fa032dbcd8e91ac",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019260.html": {
+  "fails": 0,
+  "hash": "911130f39ab61783",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019261.html": {
+  "fails": 0,
+  "hash": "9ac0c7dd6aae615c",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019263.html": {
+  "fails": 0,
+  "hash": "88709defeacf78db",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019264.html": {
+  "fails": 0,
+  "hash": "20f297a6f2e90830",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019265.html": {
+  "fails": 0,
+  "hash": "51075a9cf7db855e",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019266.html": {
+  "fails": 0,
+  "hash": "91c1343b86dc2c08",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019268.html": {
+  "fails": 0,
+  "hash": "d584cf3e9fc68ead",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019269.html": {
+  "fails": 0,
+  "hash": "4d9e2b023de6232e",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019270.html": {
+  "fails": 0,
+  "hash": "e2e7f2f9d6e92a1d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1019274.html": {
+  "fails": 0,
+  "hash": "29409982263dd272",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1023364.html": {
+  "fails": 0,
+  "hash": "42e855252109b60b",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/1019084/1019250/1023365.html": {
+  "fails": 0,
+  "hash": "5d26e667c18d0084",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004141/1004142.html": {
+  "fails": 0,
+  "hash": "287db77d6eb0a2cd",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004141/1004143.html": {
+  "fails": 0,
+  "hash": "24e0b7826b1076e9",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004141/1004144.html": {
+  "fails": 0,
+  "hash": "7387aaf1cc4a3cc6",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004141/1004145.html": {
+  "fails": 0,
+  "hash": "8b6b6325ae90d304",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004148.html": {
+  "fails": 0,
+  "hash": "fa9b4f60eaa51761",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004149.html": {
+  "fails": 0,
+  "hash": "8d6be355110d143d",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004150.html": {
+  "fails": 0,
+  "hash": "d048ef18748ef19b",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004151.html": {
+  "fails": 0,
+  "hash": "7c7eece8ffd9ca68",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004152.html": {
+  "fails": 0,
+  "hash": "92195a73e919d6a3",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004153.html": {
+  "fails": 0,
+  "hash": "0a4f6fcb1bdc626c",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004154.html": {
+  "fails": 0,
+  "hash": "94c19ba9a057ebf0",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004155.html": {
+  "fails": 0,
+  "hash": "6d36af653a2fb246",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004156.html": {
+  "fails": 0,
+  "hash": "6b789a549af220c6",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004157.html": {
+  "fails": 0,
+  "hash": "df7b44647534a4df",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004158.html": {
+  "fails": 0,
+  "hash": "c736da7da1857b67",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004159.html": {
+  "fails": 0,
+  "hash": "6106233ab4d4e50e",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004160.html": {
+  "fails": 0,
+  "hash": "46401f6138d99819",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004161.html": {
+  "fails": 0,
+  "hash": "f8c53ad10f231b91",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004163.html": {
+  "fails": 0,
+  "hash": "f5fdd2d0745d31de",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004164.html": {
+  "fails": 0,
+  "hash": "c5143ccb4a91692f",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004165.html": {
+  "fails": 0,
+  "hash": "86a4ae2dc31ad71f",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004166.html": {
+  "fails": 0,
+  "hash": "abfc95c765eec8f4",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004167.html": {
+  "fails": 0,
+  "hash": "61945926f3c7fbb6",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004168.html": {
+  "fails": 0,
+  "hash": "fe7c5dcb3d2fe75b",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004169.html": {
+  "fails": 0,
+  "hash": "2e01288e636bea5b",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004171.html": {
+  "fails": 0,
+  "hash": "fd1620b1a1df2ce4",
+  "kw": [
+   "移転"
+  ],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004172.html": {
+  "fails": 0,
+  "hash": "093fb5a1f894c6d8",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004173.html": {
+  "fails": 0,
+  "hash": "6d3f47968e072350",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1004174.html": {
+  "fails": 0,
+  "hash": "5c543323d7aa8b90",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1013196.html": {
+  "fails": 0,
+  "hash": "176face376f3e0f1",
+  "kw": [
+   "移転"
+  ],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1004147/1021854.html": {
+  "fails": 0,
+  "hash": "8c3424da2c7f4b99",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/chiiki/1007033.html": {
+  "fails": 0,
+  "hash": "09a382f9afe62067",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/kanko/1007050.html": {
+  "fails": 0,
+  "hash": "385ed59622714115",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.hanamaki.iwate.jp/shisetsu/sports/1007037.html": {
+  "fails": 0,
+  "hash": "50b427c00de7ec79",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.coco-aruba.com/kureba/": {
+  "fails": 0,
+  "hash": "278b77d9af064667",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.hanamaki-toymuseum.com/": {
+  "fails": 0,
+  "hash": "ef9f82af36ffd8cd",
+  "kw": [
+   "閉店"
+  ],
+  "status": 200
+ },
+ "https://www.hanamakihigashi-h.jp/": {
+  "fails": 0,
+  "hash": "d3b62fec64db1f69",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.hiyoko-hanamaki.jp/": {
+  "fails": 0,
+  "hash": "d6a38341cd028633",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.homenoba.com/": {
+  "fails": 0,
+  "hash": "b62e2deff74c6d91",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.instagram.com/chinsyui2023/": {
+  "fails": 0,
+  "hash": "e2144041072afa31",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.instagram.com/mohikan_syokudo/": {
+  "fails": 0,
+  "hash": "e2144041072afa31",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.ki.aso.ac.jp/ohtani/": {
+  "fails": 0,
+  "hash": "8ec33fb1b4147ddd",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.kukuruhanamaki.com/nurseryschool/": {
+  "fails": 0,
+  "hash": "a1668a8af86f4cbd",
+  "kw": [
+   "休園"
+  ],
+  "status": 200
+ },
+ "https://www.kumon.ne.jp/enter/search/classroom/1151690133/index.html": {
+  "fails": 0,
+  "hash": "216048d836e13030",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.kumon.ne.jp/enter/search/classroom/1439030084/index.html": {
+  "fails": 0,
+  "hash": "17bf1e25910ba47e",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.kumon.ne.jp/enter/search/classroom/1693943101/index.html": {
+  "fails": 0,
+  "hash": "6e32d048b461e811",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.matsugaku.jp/class_detail.cgi?name=hanamaki": {
+  "fails": 0,
+  "hash": "6b7289d232835193",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.mazel-kuji.org/": {
+  "fails": 0,
+  "hash": null,
+  "kw": [],
+  "status": 403
+ },
+ "https://www.mcs2u.com/branch/hanamaki/": {
+  "fails": 0,
+  "hash": "bcb28d2c44d4e64e",
+  "kw": [
+   "移転"
+  ],
+  "status": 200
+ },
+ "https://www.megumi-hoikuen.ed.jp/": {
+  "fails": 0,
+  "hash": "269289785debf1d4",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.navi-school.com/school/iwate/hanamaki/": {
+  "fails": 0,
+  "hash": "2d12a734852a84cd",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.nichiikids.net/nursery/gingawakaba/": {
+  "fails": 0,
+  "hash": "9bd0d5e771c12d40",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.pref.iwate.jp/kendozukuri/toshigesui/kouen/1029359/index.html": {
+  "fails": 0,
+  "hash": "04ede05187af7b78",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.schoolie-net.jp/classrooms/detail/477/": {
+  "fails": 0,
+  "hash": "a2b955065f74ce01",
+  "kw": [
+   "休校"
+  ],
+  "status": 200
+ },
+ "https://www.seifuku-sakuraya.com/blog/hanamaki/cochaco/": {
+  "fails": 0,
+  "hash": "7da44e6ae6e890ff",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.tanpopokurabu.jp/": {
+  "fails": 0,
+  "hash": "7db1a6e5bd0eaead",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.wakonoie-npo.jp/": {
+  "fails": 0,
+  "hash": "e293d9eff72f47c2",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.wakonoie-npo.jp/blank": {
+  "fails": 0,
+  "hash": "9a6eb86ce995bf70",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.warasuba.com": {
+  "fails": 0,
+  "hash": "2812ac97b64b8425",
+  "kw": [],
+  "status": 200
+ },
+ "https://www1.iwate-ed.jp/06soudan/fureai.pdf": {
+  "fails": 0,
+  "hash": null,
+  "kw": [],
+  "status": 200
+ },
+ "https://www2.iwate-ed.jp/hkb-h/": {
+  "fails": 0,
+  "hash": "0494c4e7ab4b5a05",
+  "kw": [],
+  "status": 200
+ },
+ "https://www2.iwate-ed.jp/hki-y/": {
+  "fails": 0,
+  "hash": "2b9c58d3805126cf",
+  "kw": [],
+  "status": 200
+ },
+ "https://www2.iwate-ed.jp/hkn-h/": {
+  "fails": 0,
+  "hash": "92a342f4b8e0b1c2",
+  "kw": [],
+  "status": 200
+ },
+ "https://www2.iwate-ed.jp/hks-h/": {
+  "fails": 0,
+  "hash": "47d436f83fea6981",
+  "kw": [],
+  "status": 200
+ },
+ "https://www2.iwate-ed.jp/ooh-h/": {
+  "fails": 0,
+  "hash": "1d43e7ea43666c4b",
+  "kw": [],
+  "status": 200
+ },
+ "https://yamaneko-fukushi.com/02-1-kokoni/": {
+  "fails": 0,
+  "hash": "a736a8005ad7844f",
+  "kw": [],
+  "status": 200
+ },
+ "https://yamaneko-fukushi.com/02-2-arcoiris/": {
+  "fails": 0,
+  "hash": "033ec89d47007b37",
+  "kw": [],
+  "status": 200
+ }
+}
