@@ -129,6 +129,13 @@ def main():
                 moved.append((u, fin))
         snap[u] = entry
 
+    autofix = []
+    if badge is not None and badge != len(data):
+        h = HTML.read_text(encoding="utf-8")
+        h = h.replace(f'<span class="badge">{badge}件掲載</span>', f'<span class="badge">{len(data)}件掲載</span>')
+        HTML.write_text(h, encoding="utf-8")
+        autofix.append(f"掲載件数バッジを{badge}件→{len(data)}件に自動修正しました")
+        badge = len(data)
     struct = structure_check(data, badge)
     now = datetime.datetime.now(JST).strftime("%Y-%m-%d %H:%M")
 
@@ -137,6 +144,8 @@ def main():
 
     lines = [f"# 自動点検レポート（{now} JST）", "", f"点検対象: 掲載{len(data)}件／リンク{len(urls)}件", ""]
     n_find = 0
+    if autofix:
+        lines += ["## 自動修正（ロボットが直しました）", *[f"- {x}" for x in autofix], ""]
     if struct:
         n_find += len(struct)
         lines += ["## 構造チェック", *[f"- {x}" for x in struct], ""]

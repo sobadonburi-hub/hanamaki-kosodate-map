@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name "map-check-bot"
           git config user.email "map-check-bot@users.noreply.github.com"
-          git add monitor/link_snapshot.json
+          git add monitor/link_snapshot.json index.html
           git diff --cached --quiet || (git commit -m "自動点検: スナップショット更新" && git push)
       - name: 要対応があれば Issue を作成
         if: hashFiles('monitor/has_findings') != '' 
