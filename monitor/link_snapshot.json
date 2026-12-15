@@ -1,12 +1,12 @@
 {
  "http://c-aka.com/hanakita/": {
-  "fails": 1,
+  "fails": 2,
   "hash": null,
   "kw": [],
   "status": 404
  },
  "http://c-aka.com/hanakita2/": {
-  "fails": 1,
+  "fails": 2,
   "hash": null,
   "kw": [],
   "status": 404
@@ -156,7 +156,7 @@
   "status": 200
  },
  "https://jyoseitokonomirai.org/syoukibohoiku": {
-  "fails": 1,
+  "fails": 2,
   "hash": null,
   "kw": [],
   "status": 0
@@ -280,7 +280,7 @@
   "status": 200
  },
  "https://www.actseminar.biz/": {
-  "fails": 1,
+  "fails": 2,
   "hash": null,
   "kw": [],
   "status": 0
@@ -951,13 +951,13 @@
   "fails": 0,
   "hash": "e2144041072afa31",
   "kw": [],
-  "status": 200
+  "status": 429
  },
  "https://www.instagram.com/mohikan_syokudo/": {
   "fails": 0,
   "hash": "e2144041072afa31",
   "kw": [],
-  "status": 200
+  "status": 429
  },
  "https://www.ki.aso.ac.jp/ohtani/": {
   "fails": 0,
