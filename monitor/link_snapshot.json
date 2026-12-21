@@ -1,12 +1,12 @@
 {
  "http://c-aka.com/hanakita/": {
-  "fails": 3,
+  "fails": 4,
   "hash": null,
   "kw": [],
   "status": 404
  },
  "http://c-aka.com/hanakita2/": {
-  "fails": 3,
+  "fails": 4,
   "hash": null,
   "kw": [],
   "status": 404
@@ -72,14 +72,14 @@
   "status": 200
  },
  "http://www.ki.aso.ac.jp/yuguchi/": {
-  "fails": 1,
+  "fails": 0,
   "hash": "d6af1fd8a6bd4b98",
   "kw": [],
-  "status": 0
+  "status": 200
  },
  "http://www.sasayou.jp/": {
   "fails": 0,
-  "hash": "9d3a4b6031cc6900",
+  "hash": "bb2957a622d9d311",
   "kw": [],
   "status": 200
  },
@@ -121,7 +121,7 @@
  },
  "https://hka-hs.note.jp/": {
   "fails": 0,
-  "hash": "f8d54214bfe0d937",
+  "hash": "81d2760016c38a37",
   "kw": [],
   "status": 200
  },
@@ -156,14 +156,14 @@
   "status": 200
  },
  "https://jyoseitokonomirai.org/syoukibohoiku": {
-  "fails": 3,
+  "fails": 4,
   "hash": null,
   "kw": [],
   "status": 0
  },
  "https://katekyo-iwate.com/hanamaki/": {
   "fails": 0,
-  "hash": "a1103ab22fafaca4",
+  "hash": "c650451f402f25a7",
   "kw": [
    "終了しました"
   ],
@@ -225,12 +225,6 @@
   "kw": [],
   "status": 200
  },
- "https://poppoproject.jimdofree.com/": {
-  "fails": 0,
-  "hash": "f5c185fb58680480",
-  "kw": [],
-  "status": 200
- },
  "https://poppoproject.jimdofree.com/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E5%A4%9C%E3%81%94%E9%A3%AF%E4%BC%9A/": {
   "fails": 0,
   "hash": "b288957bfec6a458",
@@ -257,7 +251,7 @@
  },
  "https://top.kodomonokuni.net/": {
   "fails": 0,
-  "hash": "891dc7c3f48aa5b1",
+  "hash": "95551697627b3ec2",
   "kw": [],
   "status": 200
  },
@@ -280,7 +274,7 @@
   "status": 200
  },
  "https://www.actseminar.biz/": {
-  "fails": 3,
+  "fails": 4,
   "hash": null,
   "kw": [],
   "status": 0
@@ -299,13 +293,13 @@
  },
  "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/nitobekinenkan/index.html": {
   "fails": 0,
-  "hash": "381c6d89e156a92b",
+  "hash": "a43910515d9957fc",
   "kw": [],
   "status": 200
  },
  "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/yorozutetsugoro/1002101.html": {
   "fails": 0,
-  "hash": "3451903e8efa618d",
+  "hash": "ca95a3ac753d1789",
   "kw": [],
   "status": 200
  },
@@ -341,7 +335,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kosodate/odekake/kosodateshien_center/1001460.html": {
   "fails": 0,
-  "hash": "780dc569fb275b2d",
+  "hash": "372f3b9e8b8eacc4",
   "kw": [],
   "status": 200
  },
@@ -359,7 +353,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001499/index.html": {
   "fails": 0,
-  "hash": "45fc060cbc30d1bd",
+  "hash": "f979d8e791584d24",
   "kw": [],
   "status": 200
  },
@@ -377,13 +371,13 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001519/index.html": {
   "fails": 0,
-  "hash": "51d29b90b0434ddd",
+  "hash": "4f689dfccfaa78bf",
   "kw": [],
   "status": 200
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001530/index.html": {
   "fails": 0,
-  "hash": "3d671d494d2ccacb",
+  "hash": "f47eb7e578e09242",
   "kw": [],
   "status": 200
  },
@@ -407,7 +401,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001592/index.html": {
   "fails": 0,
-  "hash": "aa8e75d24fd8830d",
+  "hash": "5bff9c8d983b3b17",
   "kw": [],
   "status": 200
  },
@@ -960,10 +954,10 @@
   "status": 200
  },
  "https://www.ki.aso.ac.jp/ohtani/": {
-  "fails": 1,
+  "fails": 0,
   "hash": "8ec33fb1b4147ddd",
   "kw": [],
-  "status": 0
+  "status": 200
  },
  "https://www.kukuruhanamaki.com/nurseryschool/": {
   "fails": 0,
@@ -1045,7 +1039,7 @@
  },
  "https://www.seifuku-sakuraya.com/blog/hanamaki/cochaco/": {
   "fails": 0,
-  "hash": "7da44e6ae6e890ff",
+  "hash": "3513c3cdde79671f",
   "kw": [],
   "status": 200
  },
@@ -1081,7 +1075,7 @@
  },
  "https://www2.iwate-ed.jp/hkb-h/": {
   "fails": 0,
-  "hash": "0494c4e7ab4b5a05",
+  "hash": "b44270e9363807a3",
   "kw": [],
   "status": 200
  },
