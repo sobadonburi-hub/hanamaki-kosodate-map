@@ -1,12 +1,12 @@
 {
  "http://c-aka.com/hanakita/": {
-  "fails": 4,
+  "fails": 5,
   "hash": null,
   "kw": [],
   "status": 404
  },
  "http://c-aka.com/hanakita2/": {
-  "fails": 4,
+  "fails": 5,
   "hash": null,
   "kw": [],
   "status": 404
@@ -43,7 +43,7 @@
  },
  "http://ootani-ohisamahoikuen.jp/": {
   "fails": 0,
-  "hash": "a192ecdaaeb9ce4f",
+  "hash": "733e759a2dff2e02",
   "kw": [],
   "status": 200
  },
@@ -85,13 +85,19 @@
  },
  "http://www.yasawa.jp/": {
   "fails": 0,
-  "hash": "5c25fa87ef9a8541",
+  "hash": "87241319d4aedee9",
   "kw": [],
   "status": 200
  },
+ "https://asovillage.com/": {
+  "fails": 0,
+  "hash": null,
+  "kw": [],
+  "status": 403
+ },
  "https://ginga-hanamaki.com/": {
   "fails": 0,
-  "hash": "370d7e858a58e32a",
+  "hash": "e08af5839bd3bfff",
   "kw": [],
   "status": 200
  },
@@ -155,8 +161,14 @@
   "kw": [],
   "status": 200
  },
+ "https://jampaland.com/yahaba/": {
+  "fails": 0,
+  "hash": "24b19f30101b2225",
+  "kw": [],
+  "status": 200
+ },
  "https://jyoseitokonomirai.org/syoukibohoiku": {
-  "fails": 4,
+  "fails": 5,
   "hash": null,
   "kw": [],
   "status": 0
@@ -169,10 +181,26 @@
   ],
   "status": 200
  },
+ "https://kodomohonnomori-tono.com/": {
+  "fails": 0,
+  "hash": "1e3690345faa1f45",
+  "kw": [
+   "終了しました"
+  ],
+  "status": 200
+ },
  "https://kurazemi.co.jp/business/": {
   "fails": 0,
   "hash": "79a92eb9e7389d17",
   "kw": [],
+  "status": 200
+ },
+ "https://lib.town.shiwa.iwate.jp/": {
+  "fails": 0,
+  "hash": "8956bc2050f8f6ba",
+  "kw": [
+   "閉館"
+  ],
   "status": 200
  },
  "https://manmaru.org/%E3%81%BE%E3%82%93%E3%81%BE%E3%82%8B%E3%81%BD%E3%81%A3%E3%81%A8/": {
@@ -203,7 +231,7 @@
  },
  "https://music.kawai.jp/search/detail/00M371": {
   "fails": 0,
-  "hash": "bfd0c856c1f0f471",
+  "hash": "0c053e97e8079bfe",
   "kw": [],
   "status": 200
  },
@@ -251,7 +279,7 @@
  },
  "https://top.kodomonokuni.net/": {
   "fails": 0,
-  "hash": "95551697627b3ec2",
+  "hash": "77e0794ed2f4bda8",
   "kw": [],
   "status": 200
  },
@@ -274,7 +302,7 @@
   "status": 200
  },
  "https://www.actseminar.biz/": {
-  "fails": 4,
+  "fails": 5,
   "hash": null,
   "kw": [],
   "status": 0
@@ -287,7 +315,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/1008981/index.html": {
   "fails": 0,
-  "hash": "926975b1fcb32862",
+  "hash": "3dd5de2d0c1e95f9",
   "kw": [],
   "status": 200
  },
@@ -419,7 +447,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001635/index.html": {
   "fails": 0,
-  "hash": "29635774ce9c7ca3",
+  "hash": "65d236f79f5be986",
   "kw": [],
   "status": 200
  },
@@ -443,7 +471,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001669/index.html": {
   "fails": 0,
-  "hash": "e51a43c4c7ba3eff",
+  "hash": "5f98105873baeb66",
   "kw": [],
   "status": 200
  },
@@ -479,7 +507,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007131/index.html": {
   "fails": 0,
-  "hash": "55a2726fda7ee6eb",
+  "hash": "4f6dfec564aef180",
   "kw": [],
   "status": 200
  },
@@ -503,7 +531,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1007135/index.html": {
   "fails": 0,
-  "hash": "195e1b2e6466574d",
+  "hash": "cfee0fc991da2a55",
   "kw": [],
   "status": 200
  },
@@ -521,7 +549,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/miyazawakenji/dowamura/index.html": {
   "fails": 0,
-  "hash": "06d0209ddec78eb4",
+  "hash": "d9f2892cf01ebfe6",
   "kw": [],
   "status": 200
  },
@@ -541,7 +569,7 @@
  },
  "https://www.city.hanamaki.iwate.jp/shisei/chiiki/1008205/1018382.html": {
   "fails": 0,
-  "hash": "212fb93fb5811024",
+  "hash": "1c2ae26da73d99c3",
   "kw": [],
   "status": 200
  },
@@ -909,9 +937,23 @@
   "kw": [],
   "status": 200
  },
+ "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/kosodateshienka/hoiku/19258.html": {
+  "fails": 0,
+  "hash": "e1ab9b8f6081a058",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.city.tono.lg.jp/kanko-bunka/kanko-pr/505.html": {
+  "fails": 0,
+  "hash": "4a3d4c98419deff1",
+  "kw": [
+   "閉店"
+  ],
+  "status": 200
+ },
  "https://www.coco-aruba.com/kureba/": {
   "fails": 0,
-  "hash": "278b77d9af064667",
+  "hash": "ad26b5b831f4bf27",
   "kw": [],
   "status": 200
  },
@@ -931,7 +973,7 @@
  },
  "https://www.hiyoko-hanamaki.jp/": {
   "fails": 0,
-  "hash": "d6a38341cd028633",
+  "hash": "3158d35bfccc556c",
   "kw": [],
   "status": 200
  },
@@ -945,19 +987,19 @@
   "fails": 0,
   "hash": "e2144041072afa31",
   "kw": [],
-  "status": 200
+  "status": 429
  },
  "https://www.instagram.com/mohikan_syokudo/": {
   "fails": 0,
   "hash": "e2144041072afa31",
   "kw": [],
-  "status": 200
+  "status": 429
  },
  "https://www.ki.aso.ac.jp/ohtani/": {
-  "fails": 0,
+  "fails": 1,
   "hash": "8ec33fb1b4147ddd",
   "kw": [],
-  "status": 200
+  "status": 0
  },
  "https://www.kukuruhanamaki.com/nurseryschool/": {
   "fails": 0,
@@ -1013,13 +1055,13 @@
  },
  "https://www.navi-school.com/school/iwate/hanamaki/": {
   "fails": 0,
-  "hash": "2d12a734852a84cd",
+  "hash": "611c5415dc83ca6d",
   "kw": [],
   "status": 200
  },
  "https://www.nichiikids.net/nursery/gingawakaba/": {
   "fails": 0,
-  "hash": "9bd0d5e771c12d40",
+  "hash": "da1a16559cc75832",
   "kw": [],
   "status": 200
  },
@@ -1031,7 +1073,7 @@
  },
  "https://www.schoolie-net.jp/classrooms/detail/477/": {
   "fails": 0,
-  "hash": "a2b955065f74ce01",
+  "hash": "1cd1ee1f9f999bf2",
   "kw": [
    "休校"
   ],
@@ -1039,7 +1081,7 @@
  },
  "https://www.seifuku-sakuraya.com/blog/hanamaki/cochaco/": {
   "fails": 0,
-  "hash": "3513c3cdde79671f",
+  "hash": "86ec0709f2e42dd1",
   "kw": [],
   "status": 200
  },
@@ -1047,6 +1089,33 @@
   "fails": 0,
   "hash": "7db1a6e5bd0eaead",
   "kw": [],
+  "status": 200
+ },
+ "https://www.tono-city.library.ne.jp/": {
+  "fails": 0,
+  "hash": null,
+  "kw": [],
+  "status": 403
+ },
+ "https://www.tono-city.library.ne.jp/guidance/": {
+  "fails": 0,
+  "hash": null,
+  "kw": [],
+  "status": 403
+ },
+ "https://www.tono-topia.or.jp/topiatomok/": {
+  "fails": 0,
+  "hash": "7d92cfe50ba79e25",
+  "kw": [],
+  "status": 200
+ },
+ "https://www.town.shiwa.iwate.jp/soshiki/5_2/4_2/342.html/": {
+  "fails": 0,
+  "hash": "6e12f7809643adb8",
+  "kw": [
+   "廃止",
+   "移転"
+  ],
   "status": 200
  },
  "https://www.wakonoie-npo.jp/": {
@@ -1105,13 +1174,13 @@
  },
  "https://yamaneko-fukushi.com/02-1-kokoni/": {
   "fails": 0,
-  "hash": "a736a8005ad7844f",
+  "hash": "d4e41c566b2481ac",
   "kw": [],
   "status": 200
  },
  "https://yamaneko-fukushi.com/02-2-arcoiris/": {
   "fails": 0,
-  "hash": "033ec89d47007b37",
+  "hash": "ab305f1813b9009e",
   "kw": [],
   "status": 200
  }
